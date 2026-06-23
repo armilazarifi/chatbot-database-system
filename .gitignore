@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MySQL Workbench
+*.mwb.bak
+*.mwb~
+
+# Local database dumps / exports (do not version real or scratch data dumps)
+*.sql.bak
+*.dump
+*.bak
+
+# Environment / credentials (never commit connection secrets)
+.env
+*.env.local
+
+# Logs
+*.log
